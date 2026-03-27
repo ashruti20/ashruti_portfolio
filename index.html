@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ashruti Srivastava — Developer & Consultant</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">AS<span class="dot">.</span></div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-tag reveal">Available for opportunities</div>
+      <h1 class="hero-name reveal">
+        <span class="line">Ashruti</span>
+        <span class="line accent">Srivastava</span>
+      </h1>
+      <p class="hero-role reveal">
+        <span class="typed-text" id="typed"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-desc reveal">MCA Graduate · ERP Consultant · Web Developer · Cloud Enthusiast</p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num" data-target="20">0</span><span>+</span><p>Daily Leads Generated</p></div>
+        <div class="stat"><span class="stat-num" data-target="60">0</span><span>%</span><p>Manual Work Reduced</p></div>
+        <div class="stat"><span class="stat-num" data-target="500">0</span><span>+</span><p>Daily Visitors</p></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <div class="avatar-initials">AS</div>
+        </div>
+        <svg class="ring-svg" viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="90" class="ring-track"/>
+          <circle cx="100" cy="100" r="90" class="ring-progress" id="ring-prog"/>
+        </svg>
+        <div class="orbit orbit-1"><div class="orbit-dot"></div></div>
+        <div class="orbit orbit-2"><div class="orbit-dot"></div></div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label reveal">01 / About</div>
+      <h2 class="section-title reveal">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm an <strong>MCA graduate</strong> from ABES Engineering College, Ghaziabad with a CGPA of 8.19, passionate about building practical business solutions using <strong>ERP systems, web technologies, and cloud infrastructure</strong>.</p>
+          <p>With hands-on experience at <strong>Nowara Infotech</strong> and as a freelance developer, I've automated workflows, built lead-generating websites, and customized enterprise-grade ERP systems for real clients.</p>
+          <p>I'm currently upskilling in <strong>AWS, Docker, Jenkins, and CI/CD pipelines</strong> to bridge the gap between development and modern DevOps practices.</p>
+          <div class="about-info">
+            <div class="info-item"><i class="fa fa-map-marker-alt"></i> Noida, Uttar Pradesh</div>
+            <div class="info-item"><i class="fa fa-envelope"></i> ashrutisrivastava20@gmail.com</div>
+            <div class="info-item"><i class="fa fa-phone"></i> +91-9369880410</div>
+            <div class="info-item"><i class="fa fa-graduation-cap"></i> MCA · CGPA 8.19</div>
+          </div>
+          <div class="about-links">
+            <a href="https://linkedin.com" target="_blank" class="social-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com" target="_blank" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <div class="about-cards reveal">
+          <div class="card-float card-1">
+            <i class="fas fa-server"></i>
+            <span>ERP Specialist</span>
+          </div>
+          <div class="card-float card-2">
+            <i class="fas fa-cloud"></i>
+            <span>Cloud Learner</span>
+          </div>
+          <div class="card-float card-3">
+            <i class="fas fa-code"></i>
+            <span>Web Developer</span>
+          </div>
+          <div class="card-float card-4">
+            <i class="fas fa-cogs"></i>
+            <span>DevOps Enthusiast</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-label reveal">02 / Skills</div>
+      <h2 class="section-title reveal">Tech Stack</h2>
+      <div class="skills-tabs reveal">
+        <button class="tab-btn active" data-tab="languages">Languages</button>
+        <button class="tab-btn" data-tab="erp">ERP</button>
+        <button class="tab-btn" data-tab="cloud">Cloud & DevOps</button>
+        <button class="tab-btn" data-tab="tools">Tools</button>
+      </div>
+      <div class="skills-content">
+        <div class="tab-panel active" id="tab-languages">
+          <div class="skill-grid">
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-java"></i></div><span>Java</span><div class="skill-bar"><div class="skill-fill" data-w="75"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-js"></i></div><span>JavaScript</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-database"></i></div><span>SQL</span><div class="skill-bar"><div class="skill-fill" data-w="78"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-html5"></i></div><span>HTML5</span><div class="skill-bar"><div class="skill-fill" data-w="90"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-css3-alt"></i></div><span>CSS3</span><div class="skill-bar"><div class="skill-fill" data-w="85"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-code"></i></div><span>C</span><div class="skill-bar"><div class="skill-fill" data-w="65"></div></div></div>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-erp">
+          <div class="skill-grid">
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-cubes"></i></div><span>MS Dynamics 365</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-puzzle-piece"></i></div><span>AL Extensions</span><div class="skill-bar"><div class="skill-fill" data-w="75"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-sitemap"></i></div><span>ERP Customization</span><div class="skill-bar"><div class="skill-fill" data-w="78"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-business-time"></i></div><span>Business Central</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></div>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-cloud">
+          <div class="skill-grid">
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-aws"></i></div><span>AWS</span><div class="skill-bar"><div class="skill-fill" data-w="55"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-docker"></i></div><span>Docker</span><div class="skill-bar"><div class="skill-fill" data-w="58"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-infinity"></i></div><span>CI/CD</span><div class="skill-bar"><div class="skill-fill" data-w="52"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-tools"></i></div><span>Jenkins</span><div class="skill-bar"><div class="skill-fill" data-w="50"></div></div></div>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-tools">
+          <div class="skill-grid">
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-git-alt"></i></div><span>Git</span><div class="skill-bar"><div class="skill-fill" data-w="82"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-code-branch"></i></div><span>VS Code</span><div class="skill-bar"><div class="skill-fill" data-w="90"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-file-excel"></i></div><span>MS Excel</span><div class="skill-bar"><div class="skill-fill" data-w="75"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-github"></i></div><span>GitHub</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-label reveal">03 / Experience</div>
+      <h2 class="section-title reveal">Work History</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2026 – Present</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3>Freelance Web Developer</h3>
+                <p class="company">Eagle International Packers</p>
+              </div>
+              <span class="badge badge-green">Active</span>
+            </div>
+            <ul>
+              <li>Designed & developed a responsive business website with mobile-first approach</li>
+              <li>Integrated <strong>EmailJS API</strong> to automate inquiry handling — reduced manual follow-up by <strong>~60%</strong></li>
+              <li>Generated <strong>20+ daily leads</strong> by optimizing forms and CTAs across pages</li>
+              <li>Supported <strong>500+ daily visitors</strong> through structured content and UX design</li>
+              <li>End-to-end client communication, feedback iteration & production deployment</li>
+            </ul>
+            <div class="tc-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>EmailJS</span><span>Responsive Design</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jun 2025 – Sep 2025</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div>
+                <h3>Associate Technical Consultant Intern</h3>
+                <p class="company">Nowara Infotech Pvt Ltd, Noida</p>
+              </div>
+              <span class="badge badge-blue">Internship</span>
+            </div>
+            <ul>
+              <li>Customized <strong>Microsoft Dynamics 365 Business Central</strong> across multiple modules</li>
+              <li>Developed <strong>AL extensions</strong> to enhance ERP workflows and operational efficiency</li>
+              <li>Collaborated with cross-functional teams to deliver ERP solutions on time</li>
+              <li>Assisted in testing & deployment — ensuring stable rollout of new features</li>
+              <li>Contributed to process improvements resulting in <strong>~15–20% efficiency gain</strong></li>
+            </ul>
+            <div class="tc-tags">
+              <span>MS Dynamics 365</span><span>AL Extensions</span><span>ERP</span><span>SQL</span><span>Business Central</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-dark">
+    <div class="container">
+      <div class="section-label reveal">04 / Projects</div>
+      <h2 class="section-title reveal">Featured Work</h2>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-briefcase"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Live"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Job Application Tracker</h3>
+          <p>A full-stack web app to track job applications with status updates, filters, and an interactive dashboard view. Reduced manual tracking effort by <strong>~30%</strong>.</p>
+          <div class="project-tags">
+            <span>JavaScript</span><span>SQL</span><span>HTML/CSS</span><span>Responsive UI</span>
+          </div>
+          <div class="project-metrics">
+            <div><strong>30%</strong><span>Effort Reduced</span></div>
+            <div><strong>Multi</strong><span>Device Support</span></div>
+          </div>
+        </div>
+        <div class="project-card reveal featured">
+          <div class="project-glow"></div>
+          <div class="featured-label">⭐ Featured</div>
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-globe"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Live"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Eagle International — Business Website</h3>
+          <p>Built a live business website from scratch, driving real commercial results with automated inquiry handling and strategic CTA placement for lead generation.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>EmailJS</span><span>SEO</span>
+          </div>
+          <div class="project-metrics">
+            <div><strong>20+</strong><span>Daily Leads</span></div>
+            <div><strong>500+</strong><span>Daily Visitors</span></div>
+            <div><strong>60%</strong><span>Less Manual Work</span></div>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-user-circle"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Live"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Personal Portfolio</h3>
+          <p>Designed a clean and responsive personal portfolio website to showcase projects, skills, and professional experience with an emphasis on visual presentation.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span>
+          </div>
+          <div class="project-metrics">
+            <div><strong>100%</strong><span>Responsive</span></div>
+            <div><strong>Clean</strong><span>UI Design</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-label reveal">05 / Education</div>
+      <h2 class="section-title reveal">Academic Background</h2>
+      <div class="edu-grid">
+        <div class="edu-card reveal">
+          <div class="edu-year">2023 – 2025</div>
+          <div class="edu-degree">Master of Computer Applications</div>
+          <div class="edu-college">ABES Engineering College, Ghaziabad</div>
+          <div class="edu-cgpa"><span>CGPA</span><strong>8.19</strong></div>
+          <div class="edu-highlights">
+            <span>ERP Systems</span><span>Web Development</span><span>Database Design</span><span>Software Testing</span>
+          </div>
+        </div>
+        <div class="edu-card reveal">
+          <div class="edu-year">2020 – 2023</div>
+          <div class="edu-degree">B.Sc. — Computer Applications</div>
+          <div class="edu-college">Allahabad State University, Prayagraj</div>
+          <div class="edu-cgpa"><span>Degree</span><strong>BSc</strong></div>
+          <div class="edu-highlights">
+            <span>Programming Fundamentals</span><span>Data Structures</span><span>DBMS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <div class="section-label reveal">06 / Contact</div>
+      <h2 class="section-title reveal">Let's Connect</h2>
+      <p class="contact-sub reveal">Open to full-time roles, freelance projects, and collaborations.</p>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <i class="fa fa-envelope"></i>
+            <div>
+              <span>Email</span>
+              <a href="mailto:ashrutisrivastava20@gmail.com">ashrutisrivastava20@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fa fa-phone"></i>
+            <div>
+              <span>Phone</span>
+              <a href="tel:+919369880410">+91-9369880410</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fa fa-map-marker-alt"></i>
+            <div>
+              <span>Location</span>
+              <p>Noida, Uttar Pradesh</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" placeholder=" " required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder=" " required />
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" placeholder=" " rows="5" required></textarea>
+            <label for="message">Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+          <div id="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span>© 2026 Ashruti Srivastava</span>
+      <span>Built with HTML · CSS · JS</span>
+      <span>Noida, UP 🇮🇳</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
